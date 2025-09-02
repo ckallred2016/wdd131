@@ -1,0 +1,62 @@
+* {
+    font-family: "open sans";
+    font-size: x-large;
+}
+
+.header, .links, .main, aside, footer {
+    padding: 0.75rem;
+} 
+
+.header {
+    background-color: darkslategray;
+    display: grid;
+    color: white;
+}
+
+.links {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.links a {
+    font-size: large;
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.main {
+    background-color: gray;
+}
+
+aside {
+    background-color: white;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.header h1 {
+    margin-bottom: 3rem;
+    margin-top: 0;
+}
+.main h1, aside h1 {
+    margin-top: 0;
+    margin-bottom: 17rem;
+}
+footer h1 {
+    margin-bottom: 8rem;
+    margin-top: 0;
+}
+
+
+
